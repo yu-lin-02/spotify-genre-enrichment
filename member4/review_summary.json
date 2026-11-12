@@ -1,0 +1,33 @@
+{
+  "reviewer_model": "Claude Opus 5.5 (Anthropic)",
+  "artist_groups": 1336,
+  "by_verdict": {
+    "agree": 689,
+    "still_unresolved": 382,
+    "member4_fill": 160,
+    "source_only": 49,
+    "accept_after_review": 38,
+    "revise": 15,
+    "reject_needs_review": 3
+  },
+  "by_member3_method_and_verdict": {
+    "llm_web|accept_after_review": 3,
+    "llm_web|agree": 135,
+    "llm_web|revise": 2,
+    "llm_web|source_only": 28,
+    "llm_web|still_unresolved": 1,
+    "musicbrainz_catalog|accept_after_review": 14,
+    "musicbrainz_catalog|agree": 215,
+    "musicbrainz_catalog|member4_fill": 160,
+    "musicbrainz_catalog|reject_needs_review": 3,
+    "musicbrainz_catalog|revise": 8,
+    "musicbrainz_catalog|source_only": 14,
+    "musicbrainz_catalog|still_unresolved": 381,
+    "spotify_catalog|accept_after_review": 21,
+    "spotify_catalog|agree": 339,
+    "spotify_catalog|revise": 5,
+    "spotify_catalog|source_only": 7
+  },
+  "groups_with_final_genres": 951,
+  "distinct_final_tags": 426
+}

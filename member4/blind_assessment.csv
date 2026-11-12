@@ -1,0 +1,832 @@
+artist_key,artist_name,families,confidence
+0ac84b0705773ea3498f,The Neighbourhood,"rock,pop",H
+95903d66ebdf2fbc102a,Beyoncé,"rnb,pop",H
+64c9e20ff2a4a123dc09,Coldplay,"rock,pop",H
+2210619848c218c5e441,Jennifer Lopez,"pop,latin,rnb",H
+ea25e3027b5fd40b75fe,mgk,"hiphop,rock",H
+4b734c7b69e8887ca0eb,Doja Cat,"pop,hiphop,rnb",H
+efa5c429e09ce2ca53cd,Bruno Mars,"pop,rnb",H
+8b543fe422a0698df4a5,One Direction,pop,H
+f36d1ae3397753c9502a,Måneskin,rock,H
+35237c7d6fcdc2fc0916,Two Feet,"electronic,rock",M
+041a869c1b01b1eee84f,K.Flay,"rock,hiphop,pop",H
+cce7964293ba49209502,Avril Lavigne,"pop,rock",H
+168ea431d02aae6da6c6,Shawn Mendes,pop,H
+78ab5369dbd479c6117b,Pitbull,"hiphop,pop,latin",H
+c88116f04e973d599a7e,Cardi B,hiphop,H
+2f88ae2a5dc6f807e58d,Michael Jackson,"pop,rnb",H
+66669077497b327e083d,Megan Thee Stallion,hiphop,H
+9056565ea08180efd25e,Camila Cabello,"pop,latin",H
+c133b805e491817bac0b,Selena Gomez,pop,H
+a30a224614fe62cd178f,The Chainsmokers,"electronic,pop",H
+b8a1396bd05ba9cf6ec0,Halsey,pop,H
+d0ff78e5e96639749c2e,Sia,pop,H
+9164145d922993b7300d,Chappell Roan,pop,H
+e169e0eca00f4c687f53,Nicki Minaj,"hiphop,pop",H
+f773d39f119d9e06fd35,Imagine Dragons,"rock,pop",H
+1e4fa14df4ab23f1bf75,Black Eyed Peas,"hiphop,pop",H
+93b492c239e6dd01e556,Sade,"rnb,jazz",H
+a6ca69ec9898629d58f1,Jason Derulo,"pop,rnb",H
+64108c99f98464ff801a,Unlike Pluto,"rock,electronic",M
+c6c54c3ea0c74315ead8,TV Girl,"pop,rock",H
+0f8b3611059d06dce8cc,sombr,"pop,rock",H
+1cb1348f717478631047,Chase Atlantic,"rnb,rock",H
+50ad148d2737ff54a870,Lorde,pop,H
+1ba60711356b4aea6f9d,Alan Walker,electronic,H
+dafb1d705c0e906880a3,Lil Baby,hiphop,H
+cca619ccc9ab255a0534,Alessia Cara,"pop,rnb",H
+e8e02407ea436c01e4b2,Twenty One Pilots,"rock,pop",H
+18333f633eaf7ac93fc9,P!nk,"pop,rock",H
+61cc856c639aabbe0ed6,Artemas,"pop,rnb",M
+c29d0129a09f1aa27fb7,Labrinth,"rnb,pop,soundtrack",H
+74cea7d2fc39102c69d6,Flo Rida,"hiphop,pop",H
+f65f225cf7b0735a82da,Demi Lovato,pop,H
+4ebee12cb48eef1bcbc3,Montell Fish,rnb,M
+1f8272e00cb57dcc9b5b,Sky Ferreira,pop,H
+528f9737da9427c5f14d,Son Lux,"electronic,rock",H
+c8cd909686fdb3636bbc,Jeremy Zuckerman,soundtrack,H
+28d9f828c7e17c1486d1,The Kid LAROI,"pop,hiphop",H
+e541f2087a86abb66ab9,Hozier,"rock,folk",H
+ff21a257e0321eaa4fc4,Ellie Goulding,"pop,electronic",H
+d614fa59949257b488b0,Isabel LaRosa,pop,M
+6955a90eee39555a4c78,MARINA,pop,H
+2ad970f5f759c62132cf,Melanie Martinez,pop,H
+7b4770f3fd9257d26811,JD & The Straight Chasers,"rock,country",M
+005f9bf00bb5a20e9cea,RIELL,electronic,M
+6eec0a85493f5c8a6e28,Justin Timberlake,"pop,rnb",H
+e3780cdfc73ffb5bcc37,Addison Rae,pop,H
+c68f61f7168c04887700,Lil Nas X,"hiphop,pop,country",H
+1acddbbbcacd7d664452,Phantogram,"rock,electronic",H
+b8b1fc4ca79f07d98f5e,Kesha,pop,H
+6dc75ad98e57dc4aded2,Metro Boomin,hiphop,H
+2e48004a833cb430c8bc,Khalid,"rnb,pop",H
+1feb12fb921c048f7aaa,Sam Fender,rock,H
+be8914e60d428df42eb9,"Tyler, The Creator",hiphop,H
+1fb4d4b806f8ba053c46,Gracie Abrams,"pop,folk",H
+0ba5297d88c9967cd8b8,Kali Uchis,"rnb,latin,pop",H
+6567207703cca3c6798f,ZAYN,"pop,rnb",H
+a1a66ec0e49452b9fee1,Jonas Brothers,pop,H
+9a177828641a0f830591,Clean Bandit,"electronic,pop",H
+ee4d97b97885b9ba9c05,blackbear,"pop,hiphop",H
+bb6b6eaa78c35be3f705,Lizzo,"pop,hiphop",H
+952fc5692744a506d93b,Daniel Lanois,"rock,folk",H
+aa463a164cc01ef79ebf,Benson Boone,"pop,rock",H
+fa160ad0672cb1364586,Joji,"rnb,pop",H
+40638fdf409f8651e3dd,DJ Snake,electronic,H
+37556f945d198ca45147,Mitski,"rock,pop",H
+8443152b1e947742a5b9,Lola Young,"pop,rnb",H
+fa2e7660286166045120,Madison Beer,pop,H
+4f692ed115821c0f7183,5 Seconds of Summer,"pop,rock",H
+b06c9c86ab9e1356c629,The Script,"rock,pop",H
+a0b0b79c90af400d012c,21 Savage,hiphop,H
+95d3540dcfb0f6fe79da,Dean Lewis,"pop,folk",H
+4052d69343142c12cffc,Kodak Black,hiphop,H
+e0b9f1c88709d143c8c1,Troye Sivan,pop,H
+cb25617212d96d7e96e5,DJ Khaled,hiphop,H
+ff363e7d0584a25a3702,Randy Newman,soundtrack,H
+3486f6d79e83a525ca1a,ILURO,electronic,M
+01fb43cf37038d261545,RAYE,"rnb,pop",H
+b9382317d8258488b32f,d4vd,"rnb,pop",H
+cb66065e648cc0cc3bb7,Frank Ocean,rnb,H
+2223bd660d8939f38fa6,Nelly Furtado,pop,H
+089c41dd106b435f0570,The 1975,"rock,pop",H
+b398f71af6865ec31e16,ABBA,pop,H
+b7dc696ff51d75adbf71,Conan Gray,pop,H
+4de4307a6586354552fe,Ruth B.,pop,H
+3270c315f08d68440412,Timbaland,"hiphop,pop,rnb",H
+5e880688d3d17ecfeee0,Ava Max,pop,H
+b5344317f613ad530438,Christina Aguilera,"pop,rnb",H
+e4ca6732525d9c3d7d14,G-Eazy,hiphop,H
+3d534759e9801870e96f,Birdy,"folk,pop",H
+d02ae026315f33f5c4e4,Hailee Steinfeld,pop,H
+73f3928be02a80935365,Ne-Yo,"rnb,pop",H
+7022c701f0ad47dd48d7,Paris Paloma,"folk,pop",H
+2d0e820654e89300c659,Childish Gambino,"hiphop,rnb",H
+413d6a03ad4cf70ed7a4,Woody Jackson,soundtrack,H
+0a28b698ebe4e1953c1d,Beyond The Guitar,rock,M
+f6f4314ddf6f25c949c2,Alex Warren,pop,H
+b3ab973184ef99ce4fea,Kehlani,rnb,H
+f5d50229fe93674e3e00,Steve Lacy,"rnb,rock",H
+f3bc1cac6ef74c7dc106,Gym Class Heroes,"rock,hiphop",H
+61554c12aa57bf3ff223,Selena Gomez & The Scene,pop,H
+15028fcc1d7acab4c771,The Cranberries,rock,H
+6c7047176f1c342266ca,Zara Larsson,pop,H
+693b005c5da8551b9c0e,Elton John,"pop,rock",H
+9ea4ab058cdaaa50599f,YoungBoy Never Broke Again,hiphop,H
+503ecd0c933eeb679902,M.I.A.,"hiphop,electronic",H
+4993945a2322683ee68d,Meghan Trainor,pop,H
+85d8a0b71361650ebc0a,Jack Harlow,hiphop,H
+bc0a70bed72e8a49b6b0,Niall Horan,pop,H
+d8d689f3e1fa8e6f7c84,Rae Sremmurd,hiphop,H
+ea204a01762e1a846960,The Wanted,pop,H
+2962dd523ddbd093e0eb,Tove Lo,"pop,electronic",H
+93006d6159aa4a3ced15,Arcane,soundtrack,H
+a2499ef551704e6c1ea2,Nessa Barrett,pop,H
+b0e271e8cb01ee948af8,Suki Waterhouse,"pop,rock",H
+adf649e193c42fb8347f,Ashnikko,"hiphop,pop",H
+4fcce1e1ad51423002d4,Bebe Rexha,pop,H
+05bd24b1bc6cab3a2f87,Take That,pop,H
+3dcf93e04d4b6bd3eec1,SOFIA ISELLA,pop,M
+f25ebca6ee7820e573d2,HAIM,"rock,pop",H
+06a0be51563373977288,I DONT KNOW HOW BUT THEY FOUND ME,rock,H
+222e10cd381292e6ab38,Thom Yorke,"rock,electronic",H
+a62caf9b1b6737e8bfd7,Xander Ward,pop,M
+2eba17e4cc3ddde86b6f,Bill Elm,soundtrack,H
+8364c9fc12eac4efdbe5,Robin Carolan,soundtrack,H
+2e3782583d7701a847f9,Lauv,pop,H
+5ea10374f43f3c043e2e,Tom Odell,"pop,folk",H
+32f792993b364882a242,Glass Animals,"rock,pop",H
+cc37a408a1a7acfbb227,Akon,"rnb,hiphop,pop",H
+4972c1346b780cff515b,Noah Cyrus,pop,H
+7413142290adafebd624,Tory Lanez,"hiphop,rnb",H
+69bac8e50254e0264799,Don Toliver,hiphop,H
+4897b0f02a23fe83bbe2,Jessie J,pop,H
+b1a1e8e3cf7c522ed860,Offset,hiphop,H
+d4ccfa30f2e0e0d51cfe,Adrianne Lenker,"folk,rock",H
+c810b7d63909e9335113,Lizzy McAlpine,"folk,pop",H
+3741dbe5f9bf0b80e9f4,Mike Posner,pop,H
+86b2055c4f4c28e131b8,BØRNS,"pop,rock",H
+0e4303794dcdde187df6,will.i.am,"hiphop,pop,electronic",H
+30241b208ae995c90a98,WILLOW,"rock,rnb",H
+b0be1c325657882f29fe,B.o.B,"hiphop,pop",H
+35bfdf65c705f454159c,Nelly,hiphop,H
+e5a47258c0915245d9a9,Stephen Sanchez,"pop,folk",H
+68c597ec1e334ca093c5,24kGoldn,"hiphop,pop",H
+85430c31df7e81524952,Eyedress,"rock,pop",H
+692d211450429832baeb,Fetty Wap,hiphop,H
+153d08e6b9613411e9a6,Galantis,electronic,H
+ecbb7184b7fd3a726e7d,Gwen Stefani,pop,H
+4f902e07b30eef9810eb,Jeremih,rnb,H
+cade118e3d8f7d1c1e76,Taio Cruz,pop,H
+d442b1f0209735dcaac7,Dominic Fike,"rock,hiphop,pop",H
+7b23520193182b9e58d0,Julia Michaels,pop,H
+bb84787e44b88e960489,Ashe,pop,H
+5405723336ad5813c7ee,Bazzi,"rnb,pop",H
+5d3f310d027be0d6ffd6,James Bay,"folk,pop",H
+cd96ec2f7e9f715b3981,Phoebe Bridgers,"folk,rock",H
+284ce0bc3a80e74c923b,LMFAO,"electronic,hiphop",H
+b2edfdb0accd4e4ba1fd,Lykke Li,pop,H
+c07b94033795594040c2,Sigala,electronic,H
+652eb3ace93262f92990,Poppy,"pop,rock",H
+874bba6e5bf3ad900293,Riff Raff,hiphop,H
+381b9b95f4bee3f418a1,Carlos Rafael Rivera,soundtrack,H
+afdfbb08afe9b8cedc9d,Jim Sturgess,soundtrack,H
+9a9e652e7d5293241c92,Teddy Swims,"rnb,pop",H
+9e7d7c03eafe0295e1e0,Keane,"rock,pop",H
+ac75a2d45e85cb36fc74,Myles Smith,"pop,folk",H
+349e86ccc7f19e48d1c2,The Fray,"rock,pop",H
+929f7c73a80722c2964c,Backstreet Boys,pop,H
+d7558e044431dcc60581,Mark Ronson,"pop,rnb",H
+23485fb39a32d9c6881d,Amy Winehouse,"rnb,jazz,pop",H
+3d7bce6bac8dca0f2d1c,Alec Benjamin,pop,H
+b2f66927b2b5e2d92a1b,Reneé Rapp,pop,H
+ff985cf62476145dc6f2,Cults,"rock,pop",H
+bc6e895477271ef28543,Destiny's Child,rnb,H
+9d777086112313d7d2e8,Doechii,hiphop,H
+93bdf2c8cf3ec50b9c06,Kodaline,"rock,folk",H
+9e28e57582c00755e188,OMI,"pop,reggae",H
+a7f0b0cc3fe61a9dcde1,Pharrell Williams,"hiphop,pop",H
+e1d842ecd1079e0e0608,Clara La San,rnb,M
+d2044eafb887b37d3fa1,fun.,"pop,rock",H
+dc5f0842aecbc987d8c1,Jaymes Young,pop,H
+199e3918a2a0cdc79323,Madonna,pop,H
+1f957f43c7b82663f255,Neon Trees,"rock,pop",H
+392e5023ef6d3e0122e4,Macklemore & Ryan Lewis,hiphop,H
+bc38a24c885acde22935,benny blanco,pop,H
+4d57f646f73291c62fa2,Andy Grammer,pop,H
+a1504ee0d26ed88e2485,James Blunt,"pop,folk",H
+94cc8ddd3e57881965b6,Bastille,"rock,pop",H
+e8d64a7f41f2c7bc4f77,Big Sean,hiphop,H
+8c90b1d869b0637eaae3,Olly Murs,pop,H
+b4056fb55f2d4037fba8,DaBaby,hiphop,H
+b11c56e7819ac0254018,Mother Mother,rock,H
+dc66f282ead1b114d169,Olly Alexander (Years & Years),"pop,electronic",H
+7e61847d61d65d9e3ac1,Topic,electronic,H
+6508faff7014fb57415b,Tyga,hiphop,H
+8a47e086beaf24df9f49,Dove Cameron,pop,H
+dc64d38946900fd20f99,Mabel,pop,H
+83c5c08595519e713e87,Cage The Elephant,rock,H
+0307d2ce09dde72b2059,Justine Skye,rnb,H
+096ce4b1a25354303a3e,Quavo,hiphop,H
+c28be143a1098905c0f2,The Vamps,pop,H
+3eb8c740a3b9e9da7f83,Edward Maya,electronic,H
+b0718157c8eb544a68ed,Ski Mask The Slump God,hiphop,H
+803288851c11ee1b52b4,Sleeping At Last,folk,H
+4e51ad45fec66802e736,Iggy Azalea,hiphop,H
+f926014fa8a19056b1a6,Lucky Daye,rnb,H
+b5a67509f3529aae1ec5,Cheat Codes,electronic,H
+84c4497c179060979c2b,Daniel Caesar,rnb,H
+6624dcd4c57fcb8e1e34,Scouting For Girls,"rock,pop",H
+6d57c380b53386b5ee6d,Nicholas Britell,soundtrack,H
+0324d64ab9b8f6affc21,Charlotte Lawrence,pop,H
+d227b91145f2494355a4,Oliver Tree,"rock,electronic",H
+e1f952e9f8fd4fc07c3e,Nino Rota,soundtrack,H
+228c9976b6a794a38f9c,Rita Ora,pop,H
+12f341e427a1b94106af,The Pretty Reckless,rock,H
+5d5bbdadc1e065eda96f,Fergie,pop,H
+52725d00bf45534a3b5e,The Veronicas,pop,H
+473351ed3961d152db8c,WWE,soundtrack,H
+98d5eb944d04472063f8,Geoff Zanelli,soundtrack,H
+973978034b167e933c3f,Hilary Duff,pop,H
+1d6073c2adf6f22519c5,PVRIS,rock,H
+cdc183a5ee30bda36a21,Anna Marx,"rnb,pop",M
+ba0eca1a1dd0b57cc483,Anna Calvi,rock,H
+50161bc36219e47149a0,Christopher Lennertz,soundtrack,H
+d88532c3a2e041685b98,YGF DEVO,hiphop,M
+1f3aec4ceaa2014f601c,Dana Fuchs,rock,M
+6a2ab822848aa3f688f0,Paris Hilton,pop,H
+2758cb7c6ae85c3a43b0,Rosa Linn,pop,H
+96919dd666b732afdb87,Bill Elm & Woody Jackson,soundtrack,H
+cc37c9c47cdaa2b7fc09,Valve Studio Orchestra,soundtrack,H
+36e45b0032106d2ba2b7,Saja Boys,pop,H
+01aea9949d38b6daa646,The Goo Goo Dolls,rock,H
+dc9eeae7a93e303d899b,Gorillaz,"rock,hiphop",H
+9091501ff9983c0c6520,Lord Huron,"folk,rock",H
+13d2e9f014a725fc953e,Gigi Perez,"pop,folk",H
+8f893219570ff59d9a92,Hotel Ugly,hiphop,H
+2de29191b270d4787622,Laufey,"jazz,pop",H
+f503202898fc722d0c24,Empire Of The Sun,"electronic,pop",H
+c102ca0e244af9955627,Natasha Bedingfield,pop,H
+48dfca17a17eb8e25ea8,Foster The People,"rock,pop",H
+8d672e29c53ca23826c1,Noah Kahan,"folk,pop",H
+6d5e3d349c788b78a316,Billy Idol,rock,H
+e635b95782776a86f439,Kings of Leon,rock,H
+b27f9f6928df2a602605,MAGIC!,"pop,reggae",H
+a91304f46487c4854fb1,Portugal. The Man,rock,H
+8d5d26bf803fd713129b,Snow Patrol,rock,H
+ddd225bb733a1329941b,The Rare Occasions,rock,H
+e0058843208e6cd9076f,Kid Cudi,hiphop,H
+7f94fddb33d1d339f45c,Macklemore,hiphop,H
+e160b3d9ebdfe9733c5c,Shaboozey,"country,hiphop",H
+5d6af4c0cd740bb4606e,Tommy Richman,hiphop,H
+f9373af7c85452685292,Carly Rae Jepsen,pop,H
+fd6780d8d5c0e42a37c3,DNCE,pop,H
+3423505f3401325a9ab8,Gotye,"pop,rock",H
+ce3d620fc9a740c73354,Beach Weather,rock,H
+fa3923098217521c3a20,Cassie,rnb,H
+b776f6c8ea96bc5f2c50,Max McNown,country,M
+c51990bf91cf969ce37e,R. City,"hiphop,reggae",H
+6df9fe0010cc37d0e467,Soulja Boy,hiphop,H
+aa2aa4d31a4fa79bfa18,Sydney Rose,pop,M
+2123922ab2f1fa65a127,Fifth Harmony,pop,H
+8022915df5ebc058f830,Iyaz,"pop,reggae",H
+c9b30648c0bb331bcbb7,JVKE,pop,H
+11e4cf82b12eec3700ab,Sean Kingston,"pop,reggae",H
+2209a28e45265e453f39,Anne-Marie,pop,H
+0157261775a5a5fea5d2,Dido,pop,H
+b8d4c80dc7b5e0ae2296,Nico & Vinz,"pop,reggae",H
+3f71d51cadbc47e5d722,Owl City,"electronic,pop",H
+62805c4a94dce2c18620,Robin Thicke,"rnb,pop",H
+aabf9ffca0bf14814128,Smash Mouth,rock,H
+4adce74e0b14b42c0c17,Toploader,rock,H
+a2e1a5167a6365607e29,Baby Keem,hiphop,H
+0eae7e400b502ca48e9f,bbno$,hiphop,H
+d14c259f9aee09ffaf07,Bryan Adams,rock,H
+f5bcc0d49a611b7cabe0,Sevdaliza,"electronic,pop",H
+7c400199bada661a5670,Logic,hiphop,H
+327cbb9534bf69629b90,Robbie Williams,pop,H
+d7d0f5a23e557338a57d,Sasha Alex Sloan,pop,H
+c7cd63efec78be2a9146,SIENNA SPIRO,pop,M
+38152119096627487033,Wale,hiphop,H
+e49b75b77e5975cba2f1,YUNGBLUD,rock,H
+1a24f4f08782b5034620,Ali Gatie,"rnb,pop",H
+c4463d1c397d8d28aa86,BANNERS,"pop,rock",H
+3b551a9c840b10360aac,Bishop Briggs,"rock,pop",H
+248637a16504df16d02a,Duncan Laurence,pop,H
+e3f76e34b71535704fe1,Icona Pop,"electronic,pop",H
+5bac34e064661e5333dc,Magdalena Bay,"pop,electronic",H
+36d9617c70dcdfaf7b09,AWOLNATION,rock,H
+9ad1eb433ef53ad894db,Elley Duhé,"pop,electronic",H
+cd12082cb04525628a05,George Ezra,"pop,folk",H
+aad026b731c7a56190c6,Jessie Murph,"country,pop",H
+ede86d735b32dc20d490,Mac Miller,hiphop,H
+29d4fa1383d7f62b2f30,SAINt JHN,"hiphop,electronic",H
+01c3cf1ac55c4eb0520a,The Temper Trap,rock,H
+556827302014820054ee,gnash,pop,H
+90bdb3e25cdb987cd38b,JP Saxe,pop,H
+a4af7cb188e219f48d05,Polo G,hiphop,H
+71e68a6cc0d05a101e2a,Russ,hiphop,H
+70044580f17655d018ed,Tones And I,pop,H
+691e0ce19dfa4356decf,Travie McCoy,"hiphop,pop",H
+71e35b8c1a7c4a1e5132,GAYLE,pop,H
+d5aa53a29d5b30bf5822,La Roux,"electronic,pop",H
+ede833436b777996d68c,Leon Thomas,rnb,H
+70b53241228abc8e9707,Sara Bareilles,pop,H
+34f3324c8b0b87f08d06,Flo Milli,hiphop,H
+2c75c9b293a93df4d2d2,Lupe Fiasco,hiphop,H
+e9e7a452c8d1589d7f51,The Pussycat Dolls,"pop,rnb",H
+4969ec38fe501bbf9c44,4batz,rnb,H
+b279413b20a2caf46cab,Crazy Frog,electronic,H
+d1a471104d4d1b125d7a,MEDUZA,electronic,H
+93e8f7163c1a222b4e68,Ruelle,"pop,soundtrack",M
+4d9e779cd9bdb7cbf1ae,DNA,electronic,H
+31b1dc428bf494c004aa,Key Glock,hiphop,H
+517114dd948343a6670b,Manu Pilas,"soundtrack,world",M
+0a81363c45835e28825e,NEIKED,"electronic,pop",H
+d8664da0da2eb4fcd9d7,NLE Choppa,hiphop,H
+285160692b0f0bbbc770,Aminé,hiphop,H
+8534c527c8ce30470387,Bedroom,"pop,rock",M
+5f77d8295a60fa3245c9,Liam Payne,pop,H
+fdc4c3b7c29671a6a3ed,Michael Schulte,"pop,folk",H
+b85ac8c1e0242d1217bd,Naughty Boy,"electronic,pop",H
+28ba4831dde0f29ce96f,Rudimental,electronic,H
+afbdf966d6b7020793fb,Asaf Avidan,"folk,rock",H
+38b90c6396d282e6b4ca,Desiigner,hiphop,H
+edbba324ba644ab52b54,FINNEAS,pop,H
+ba7fea8f48422e279bb3,Ice Spice,hiphop,H
+3fde0bff066f6a16f9f0,Trevor Daniel,"rnb,hiphop",H
+67fec2e7c02e32e5ca50,Young M.A,hiphop,H
+a7945aaee57b3a329327,KYLE,hiphop,H
+f6d2bc80e87eb01d7352,Lily Allen,pop,H
+ccaaa4e4810db73686ae,Sam Fischer,pop,H
+ec9dbd348a66444eb297,BENEE,pop,H
+acafdb984cdd71885a43,Cordae,hiphop,H
+a7127272a781f15d49c1,Dermot Kennedy,"folk,pop",H
+2c846a2dbeeec631997d,Lil God Dan,hiphop,M
+1ce3061815ae38deb02f,Saweetie,hiphop,H
+8e3733c465f41d3944a1,Aly & AJ,"pop,rock",H
+4e21cd6ca8dfb6d7d15c,Olivia O'Brien,pop,H
+338d93bf7503d339110e,Adam Hicks,"pop,soundtrack",H
+5a6cc2304de4edc3d9fe,Agnes Obel,"folk,classical",H
+d8679cb515258ca272c4,CeeLo Green,"rnb,soul",H
+f3c725b28a864f5f3d15,Huey Lewis & The News,rock,H
+5b53e0ee71096a7a52d1,Little Mix,pop,H
+6c1fbc48abfb065eb0a7,Mindless Self Indulgence,"rock,electronic",H
+c11f150415f02c175623,Penelope Scott,"pop,folk",H
+3cb6b46238477e4a72a4,DRAM,"hiphop,rnb",H
+d9a83421d28986f8f98e,HRVY,pop,H
+4f77ece877f023994b4d,Jann,pop,M
+5328af0f9ac2de8aa0d0,Vanessa Carlton,pop,H
+f50529993cbccc6435cd,Maribou State,electronic,H
+f31774a5205ed350525b,Emily Osment,pop,H
+7ecfd3113a0815e08792,Jaden,"hiphop,rnb",M
+fa2d6194530d3b53a0a9,Kim Petras,pop,H
+ad10e524528ff2b02cb5,Nothing But Thieves,rock,H
+ed90f83c3901882ac3ae,October Surprise,rock,M
+9818d4a965e153abf706,Mimi Webb,pop,H
+d3d206bae368b1d5b997,Fabolous,hiphop,H
+3067bcf25e7d0e14c34a,Billie Marten,folk,H
+953c5fb18b2b36441697,Morphine,rock,H
+397c5f4e6b8959ba535f,009 Sound System,electronic,M
+014cc81cb809a1a7506f,Allie X,pop,H
+77526c5cac102d269b60,Hayley Kiyoko,pop,H
+b92d1e04299587879de8,Stevie Nicks,rock,H
+5b9d778d69b2141eea1c,Tokio Hotel,"rock,pop",H
+4259ecdaaa13404c1e13,BANKS,"electronic,rnb,pop",H
+c9809a9524a370b91e26,Carlie Hanson,pop,M
+104f4de7ec3dedc38196,Jordana Bryant,pop,M
+9f1c1505af82c0290a65,Helena Deland,"folk,pop",H
+6cd9d613dbec70d66a8e,Alaina Castillo,"rnb,pop",H
+d7edb988cad1a92c3b07,Kenzo Cregan,pop,M
+b2dc9bb508191e913eb5,Ashley Tisdale,pop,H
+b39853b040b3efd92a37,MEG MYERS,"rock,pop",H
+418ed8183cc898ca216f,Rodrigo y Gabriela,"world,folk",H
+8ae71042925bba377f53,BONZIE,"rock,electronic",H
+2808e31bb3f9d0db609f,Wafia,"pop,electronic",H
+25e05ed4aaf6c1c3a4d5,Alex G,"rock,folk",H
+ca7d5bdf77e4711f4f5d,Heitor Pereira,soundtrack,H
+d1f1d73a2a35d7d79685,Jamie Christopherson,soundtrack,H
+263a6422d53c778bea71,Stelvio Cipriani,soundtrack,H
+8a6c7aefdb5ef4b5ef74,Mark Mancina,soundtrack,H
+d23cb318a8665a861d82,League of Legends,soundtrack,M
+64aee5a487ba10d88328,shotty,"hiphop,rnb",M
+a92582f30b9191a5d005,Atli Örvarsson,soundtrack,H
+0da4fa812e9f357db004,Nicky Youre,pop,H
+c23c94ca10903caacf73,Internet Money,hiphop,H
+be6463f2a984ae3078a5,Neal Acree,soundtrack,H
+9d0f4659f105968e87a6,Alexandra Savior,"rock,pop",H
+6b4c677237492361de67,David Arnold & Michael Price,soundtrack,H
+3923cf87c55153a0f1b7,JLS,pop,H
+b1e77cd7be5599fd0587,MOTHICA,"pop,rock",H
+23fce90012c08ffe5160,Nick Cave & The Bad Seeds,rock,H
+aac0969ca04a3413d852,Todrick Hall,pop,H
+31a878a7911ac971ffde,The Police,rock,H
+ccf9a5ca1ec6d6d79af1,Djo,"rock,pop",H
+cda0a856a98f0b3f39bc,The Walters,"rock,pop",H
+35f7ffe04f222e583110,WizTheMc,"rnb,pop",M
+53d5f6209d3347fdb523,French Montana,hiphop,H
+55740a79d6cd4e40cadd,bôa,rock,M
+3fb376167879b280535d,Imogen Heap,"pop,electronic",H
+637e6285195b2d658ed5,Jeff Buckley,"rock,folk",H
+e4f4f0f024a8db3e72ec,yung kai,"pop,rock",M
+31724091b72ac3daf327,Chris Isaak,rock,H
+116692fe957cc37cd58f,Bruce Springsteen,rock,H
+821a9eeb0a02ee7a96d6,Dasha,country,H
+4311134b8cbe3c26f2cb,Wheatus,rock,H
+d6a06363cd216f3519c6,Crowded House,rock,H
+7a4d7afa802be3154a02,Cyndi Lauper,pop,H
+f0f3def16fe4e964b2a9,Powfu,hiphop,H
+84b9cbb2c5a33d1bbced,Richy Mitch & The Coal Miners,"folk,country",M
+a5107e797d49b7600fc6,Seafret,"folk,pop",H
+e59dacca72d83ac7a358,Waka Flocka Flame,hiphop,H
+76a90abd63ce5f385844,Estelle,"rnb,pop",H
+ff3a2bbe9cd9d767aeda,Gesaffelstein,electronic,H
+3c40f7a7a2b13d3de621,Gnarls Barkley,"rnb,hiphop",H
+5afa3c3a941fdaed2df1,No Doubt,"rock,pop",H
+0bd9dc8503b06c5f7ec9,Paloma Faith,pop,H
+4c385702ac5354a28cf8,Spice Girls,pop,H
+174c15eae8f71ee4a0e0,SYML,"folk,pop",H
+7165f698a16dfe522e0d,t.A.T.u.,pop,H
+9712c8f6a5ce091375c9,*NSYNC,pop,H
+a0cc4ddf9e7352b9e3ea,Cutting Crew,"rock,pop",H
+9c604beb94d373443e28,iñigo quintero,pop,M
+349b3190be299fcce50a,Jungle,"electronic,rnb",H
+89dc7401e738ee123be6,Michael Marcagi,"folk,pop",H
+211a3b8ac0c1470d4228,MKTO,pop,H
+69f33a340a8e09c94037,Plain White T's,rock,H
+c57f8d610249106cf89e,Rainbow Kitten Surprise,"rock,folk",H
+1a5510f995441b270826,Rio Romeo,pop,M
+c8d9242e4c9ab965b373,Sophie Ellis-Bextor,"electronic,pop",H
+71f2c07f35ad4a23c306,Thirty Seconds To Mars,rock,H
+ccf000aa274268cea20f,American Authors,"rock,pop",H
+f88e6fc9b7dbf6df462e,Axwell / Ingrosso,electronic,H
+14df4eb2a71dbc2b1149,Chord Overstreet,pop,H
+3868f14e6b125747a068,Frou Frou,"electronic,pop",H
+50c9442c9940a9bcd656,Majestic,electronic,H
+b1e5f91271ad46670744,Mr. Probz,electronic,H
+7e7d7d70614988c30b50,Soap&Skin,"folk,electronic",H
+2a65fea1bc97a820488b,Amy Macdonald,"folk,pop",H
+7e7291f0b17b0611f5ef,Ben E. King,"rnb,soul",H
+ca22f515cf165c9ea1e4,Bon Iver,"folk,rock",H
+056fed5a766cb5a93ff6,Declan McKenna,"rock,pop",H
+03a0d67774eedab89c00,Dynoro,electronic,H
+31600a64645e22dc149d,Faye Webster,"folk,rock",H
+4b92631d39c1d662b027,Kungs,electronic,H
+7e7830cae0f18d50455d,Lou Bega,"pop,latin",H
+da5685ac3f26b04926c9,Quality Control,hiphop,H
+8df55b1e999b1498c31a,Rag'n'Bone Man,"pop,rnb",H
+614cb80b6d1bb8ec13cb,Anna of the North,"electronic,pop",H
+2b2a1ed15dd7fe651976,Carly Simon,"rock,pop",H
+0dd935bb8961241e6098,Hippie Sabotage,"electronic,hiphop",H
+994f0ca39eadf7632fcc,Jack Ü,electronic,H
+e6541b712d43f1e73596,Alek Olsen,pop,M
+05ee7640a8cba117028d,Daniel Powter,pop,H
+661e9597b0cdb2210a08,Elle King,"rock,country,pop",H
+c1d17579b0afc53194fc,JACKBOYS,hiphop,H
+a4d5451a3d3c723b9a87,Kenya Grace,electronic,H
+a4bbe0193de8d28e2cf6,Loud Luxury,electronic,H
+3c2153c3c6d7d959844c,Mark Ambor,"folk,pop",M
+4ba403de7ad9b1aa4953,Paul Russell,"country,pop",H
+4bca2dbf024461ed8acf,Peggy Gou,electronic,H
+c1ab64056f12b9403cd4,Shouse,electronic,H
+279a5b03def69d581fa8,The Outfield,rock,H
+2f94f9fcb053b62e5e95,Amber Run,rock,H
+9dfc941b7183e7cf4cd0,Arizona Zervas,hiphop,H
+581f73d66f6fd2af1f3c,Bloodhound Gang,rock,H
+5c2be81b5770d416111e,Blu Cantrell,rnb,H
+861a493f38edb898e171,Bonnie Tyler,"rock,pop",H
+763bba837545a6902e70,Cartoon,electronic,H
+1e184b3dfb484a71c07e,Elliot James Reay,pop,M
+4f2ec51a4cdf3334b5a5,Kid Ink,hiphop,H
+57e3795a3bddf3ecc09f,Kina,"electronic,rnb",M
+5ac34d6e595a86071f32,Surf Mesa,electronic,H
+c57e22684f27c481d523,Celeste,"rnb,soul,pop",H
+5af64ff27d8bc0b9458b,Lil Dicky,hiphop,H
+776ec9bc44c36f374881,MC Hammer,hiphop,H
+cc02badc64c32614bf3c,Rachel Platten,pop,H
+8ef97887fd17e023ec4b,Santana,"rock,latin",H
+bd2aa2e444dff6cdbf5e,Sheck Wes,hiphop,H
+5ba85e0d69210c3f47c0,Shy Smith,pop,M
+50d91a20bfb11335eddb,Woodkid,"pop,electronic",H
+4d85b3448f643b46ce68,X Ambassadors,"rock,pop",H
+6c1d02326f7094dca3f6,Cobra Starship,"pop,electronic",H
+bc02a5db53f7e5accd7a,Echosmith,pop,H
+4ec51082ce7957183192,Mustard,hiphop,H
+1bc0d08446b89e32aaae,Rob $tone,hiphop,H
+fe60892bb756d9a52a2f,Will Smith,hiphop,H
+aca6e0f8554294854562,Öwnboss,electronic,H
+00adfb6a91293312fade,Far East Movement,"hiphop,electronic",H
+1545ef68f7431fae8d32,Manchester Orchestra,rock,H
+74b91476c4b77e07f5c5,Mura Masa,electronic,H
+d9262e7fb868c5020614,PUBLIC,pop,H
+ed24cb644e369da76c85,Rednex,electronic,H
+93894023ea40ac10aa80,Timothée Chalamet,soundtrack,M
+0054f93b168969a95ded,Witt Lowry,hiphop,H
+dd384d8d18adf6f4b507,Y2K,electronic,M
+da9dadc5145c115ac077,A Great Big World,pop,H
+d057b6ba87afe8b555af,Blue Foundation,"electronic,rock",H
+051aca07c98a35e6160d,Candi Staton,"soul,rnb",H
+a256b4a1dd8213bfc257,Jawsh 685,"electronic,pop",H
+240ba4d93f54694bfb49,Masked Wolf,hiphop,H
+3892366c2b2cff31465c,Mike WiLL Made-It,hiphop,H
+4c5870da7f411191079b,Rod Wave,hiphop,H
+5d9d805ec70b61594a41,Sara Kays,pop,H
+bded4d50192637f2ac01,Young the Giant,rock,H
+7ee8c1868ac0f30e7055,Alex & Sierra,pop,H
+d3f4ed2e7207feb2b575,BADBADNOTGOOD,"jazz,electronic",H
+d1b95f14ee574fcef32d,Blxst,hiphop,H
+a52705ee612734750c17,Booker T. & the M.G.'s,"soul,rnb",H
+8970cc2cf8265d56891e,Em Beihold,pop,H
+94e5674f1fb4cdbd23fc,Haley Reinhart,pop,H
+eeec16e8aeef1aefde66,James Morrison,"pop,soul",H
+270872a4ea6bc2111c35,Jax Jones,electronic,H
+fecd5d3e80e826e5e8a6,Lele Pons,"latin,pop",H
+14d720bba7b5175c6797,Muni Long,rnb,H
+65acd3c1240cdf012768,Nick Jonas,pop,H
+c61742cbf2a8f4025e4c,Regard,electronic,H
+a730242986104a751ac3,SAULT,"soul,rnb",H
+1e8766e197996013e3a5,Tommee Profitt,soundtrack,H
+5daeeb4524cb3d536075,Young Money,hiphop,H
+0936a744087b6cf887a0,Young Stoner Life,hiphop,H
+56835359e8eda973ad5f,03 Greedo,hiphop,H
+93e53a12057ae166373e,Alexander 23,pop,H
+f31677df679e0ee8c6a4,Bad Meets Evil,hiphop,H
+9177e1f74567085dacab,Bobby Shmurda,hiphop,H
+c51972eff8db018ff780,Bridgit Mendler,pop,H
+0b76b2dda2918435b3b4,Coi Leray,hiphop,H
+ab096daf3fa76384ea5c,Ed Sheeran & Justin Bieber,pop,H
+89aee39c84b1a80ecad3,Fitz and The Tantrums,"pop,rock",H
+eff6d1799b2acd4d9a0b,Jeremy Zucker,pop,H
+416d1fe9d66826adb388,John Carpenter,"soundtrack,electronic",H
+eed4ea4132d21e766abd,Nebu Kiniza,hiphop,H
+53614cdf3528767723e8,Zoe Wees,pop,H
+274f6ae5ecb79b2c4d6c,Au/Ra,pop,H
+a32a48d4eee95a76819e,Charles & Eddie,"pop,rnb",H
+2db7161ec31c5b74e3e0,flora cash,"pop,folk",H
+e445eab05ed1ba94233f,Freya Ridings,pop,H
+7ca7ab11b23af92c2331,Hot Chelle Rae,"pop,rock",H
+2bf66bafd96ada382fd5,James TW,pop,H
+acda90896836809937ac,Jay Rock,hiphop,H
+7c98971902d806ab8d9b,Kid Rock,"rock,hiphop,country",H
+640b4dc7f4a2acf9d27e,PRETTYMUCH,pop,H
+21ea20d886d40147ce97,Snakehips,electronic,H
+e5557e37c68ce80161ce,StaySolidRocky,hiphop,H
+77cd786f48c068fb8538,Superfruit,pop,H
+8aa476233e679660dc26,The xx,"rock,electronic",H
+f875c84a2670b6209a99,Big Red Machine,"folk,rock",H
+58148dff38e48478495b,DeJ Loaf,hiphop,H
+fbf6cb5758a7ea958a19,JP Cooper,"pop,soul",H
+42815917345a024bf6ae,Kris Kross,hiphop,H
+77865faff5414919fc7f,Mae Stephens,pop,M
+24f0df525d20ccb959bd,Peachy!,pop,M
+3d5cfd4b8d7881236832,Armani White,hiphop,H
+7401f4d175cd9bcfc7c6,Baby Tate,hiphop,H
+77121116bd982decb09f,Delaney Bailey,"folk,pop",M
+843ccfb538a446462c88,Diddy - Dirty Money,hiphop,H
+f8eee45eab2b50761211,Gang of Youths,rock,H
+f536badf496768ea5847,John Newman,"pop,soul",H
+682b375a43f9a60d94fd,K'NAAN,"hiphop,world",H
+c49ab8140ca8a7498039,Kat Dahlia,"pop,latin",H
+823ecd53fb51849b958d,Kevin Gates,hiphop,H
+b5aa848343efccd18ed8,Silentó,hiphop,H
+742f5ed3eaed7196bdf3,Chlöe,rnb,H
+8324519fe2e588ccb217,Everything But The Girl,"electronic,pop",H
+6aa890db9543717be134,Matt Maeson,rock,H
+2d275a74912cca2e02e6,Metric,"rock,electronic",H
+739776f1665163f82306,Natalie La Rose,pop,H
+0fd6572fd438545f31fc,Toosii,hiphop,H
+c86c3abc98ec3e4768e6,Ylvis,"electronic,pop",H
+f94cf2aaaf59bade4fff,Ciara,rnb,H
+a2ce6dd5cbb19b8cb1db,Elita,pop,M
+4913ece6581ab072ce8a,Gavin DeGraw,"pop,rock",H
+7e4bdf221b52d9500e7c,Kiiara,"electronic,pop",H
+6cd1c0e957072fbbf481,Latto,hiphop,H
+25e7c9622f5abd921b3e,Louis Tomlinson,pop,H
+9cb4dff05620162f3480,Noisettes,"rock,pop",H
+1134f22f8cbf5619a6e0,Ron Pope,"pop,folk",H
+6895a9abeadbe4f11db0,Sugababes,pop,H
+bc66fed8a07c7ca31bdb,Yung Gravy,hiphop,H
+fe33e6ddded278178868,Anson Seabra,pop,H
+72bb0bbcd01c4d2fa1a3,Bella Poarch,pop,H
+ae8543f2a249d27a0829,Clinton Kane,pop,H
+042addb441cd0113acde,Ghostemane,"hiphop,metal",H
+1f898ea9886ce4a1eccc,JNR CHOI,hiphop,M
+4b417d1fa225f4ac9a23,Joel Adams,pop,H
+f81e127099763b9e2e89,KALEO,rock,H
+c0194df6115370c5322f,Kelly Rowland,rnb,H
+95ae1394e306267a252d,mehro,pop,M
+daeec647df0be3ad70d4,Michael Cera,rock,H
+ce20efb90d6f4019994b,Michelle Branch,"pop,rock",H
+0fb5b9d93b35d7a3a750,Raaban,electronic,M
+c1308775c4f21fd60a7c,RealestK,"hiphop,rnb",H
+f263bc01c7630f6fa75a,Skylar Grey,pop,H
+e60027921609c4220eb1,Tash Sultana,"rock,electronic",H
+3c6df07998960a75dcc4,The Heavy,rock,H
+225bdf16948e3cd8be7c,Adam Lambert,"pop,rock",H
+68f2772a0ef12b5a213e,Indigo Girls,"folk,rock",H
+38eddf672f630e5d55e9,JADE,pop,H
+116ab6644dfc8e212f8c,Nea,"electronic,pop",H
+e7b18240079721297012,Zombie Nation,electronic,H
+56aad12f17db22a72710,Aidan Bissett,pop,M
+9d7efb2890873417b0b3,Bryce Fox,rock,H
+7699cc1e229ffd84d9c9,Chance the Rapper,hiphop,H
+c2e8ff1c49be22ac9fb2,Denzel Curry,hiphop,H
+2b17e052303ec7c8f79b,Nardo Wick,hiphop,H
+a1fac6f56cf477578dfa,Olivia Newton-John,pop,H
+ba0a6165b775f35e9622,WALK THE MOON,"rock,pop",H
+221dfdaab4de070f6a25,AJR,pop,H
+78a6f57d8ff7474d43e3,Alex Clare,"electronic,pop",H
+bd58d6258a461112dcce,Daughtry,rock,H
+5ebe9c3f8f6647cd3e13,Dr. Dog,rock,H
+35eae7eaa988b3d19573,Lauren Spencer Smith,pop,H
+d3de273e337b15a3ffa5,Leona Lewis,pop,H
+7cd476562c9d80be8f6f,Lil Pump,hiphop,H
+b66349fd29d1827b35af,N.E.R.D,hiphop,H
+37cd3c7039b9aaea8b7f,O.T. Genasis,hiphop,H
+9bac32773bffb6a93664,ScHoolboy Q,hiphop,H
+1575e23599297fe11ad4,The Last Dinner Party,rock,H
+b8e246c2163e4ce4636f,Andrew Belle,"pop,rock",H
+a0a3369ad0448bb3792c,Lil Yachty,hiphop,H
+960bc0e4be1c5096d3eb,P.T. Adamczyk,soundtrack,H
+448215e8796d223961de,Sam Sparro,"electronic,pop",H
+f9ac14c13da575d61ad7,Aimee Mann,"rock,folk",H
+9ffb91ae3bcb66f075ae,BlocBoy JB,hiphop,H
+02e6ec17199f82da60eb,Gin Wigmore,"rock,pop",H
+40edef9f4976ae0fe028,Girls Aloud,pop,H
+2b679eb101ecb0241e5e,Joywave,"rock,electronic",H
+5a99c57b24b4f79e6a50,Troy,"pop,soundtrack",H
+805c942d709007b93973,Adam Levine,pop,H
+364e531bd65c228d87c4,Jutes,hiphop,M
+92dcc78f994bcf8383c4,Oh Wonder,"electronic,pop",H
+739af48b1018efc2c3dc,RHODES,"electronic,pop",M
+bac86d1dc54397e603ca,SoMo,rnb,H
+14422e94458a1a622365,Arlo Parks,"rnb,folk",H
+8644c8af89f1a425dbde,grandson,"rock,hiphop",H
+9bd49a9567c777d61f99,Huncho Jack,hiphop,H
+7195441eed003d8c8d62,Sickick,"electronic,pop",H
+58250da54735cb212bcc,Van Morrison,"rock,folk",H
+8ee7a597151e33ae86cc,Vince Staples,hiphop,H
+0d9ea137859b176dffaf,Ashley Johnson,soundtrack,M
+2a9e93871121447100da,Becky Hill,"electronic,pop",H
+f7cd33f5bef406388ae0,Jonasu,electronic,M
+8abe6f70f600f3d1a149,Klangkarussell,electronic,H
+c8a0597f3bb567b63eba,Ross Copperman,"pop,country",H
+ab80d33fe779c304872f,Switch Disco,electronic,M
+7b164d0b9ce88299d015,Tom Grennan,pop,H
+69759384a2997d7c8f2f,mansionz,hiphop,H
+5a777a4b8de163f868f3,Maya Hawke,"pop,folk",H
+4ea49ac74b0d57a28a9c,NoMBe,"electronic,rnb",H
+d5eb489a9f824fc187cc,Simon Curtis,"pop,electronic",H
+1e953ab33063efe2baa0,Chipz,electronic,M
+82e720d4285fa9351c25,Franco Micalizzi,soundtrack,H
+4c365c2249fda428618f,LMNT 115,electronic,M
+bf8a1bade4f23b79e0f6,Nessi Gomes,folk,H
+aca30c1ce91496e240ef,Pixie Lott,pop,H
+d653b016db1da8f5b36f,R2,"hiphop,rnb",M
+f9746da2de1d02f8fb31,Ryn Weaver,pop,H
+29be12cda9b51b69f4a5,Van Herpen,electronic,H
+54ca4443b76f85f2d5d7,Bea Miller,pop,H
+b13f4ddeeca890e5f454,LAUREL,"pop,electronic",H
+f6bb04cd09db1f62eb38,Le Castle Vania,electronic,H
+51b40c9947e4735a4b2e,Survivor,rock,H
+200b6d4a59737958d17b,UPSAHL,pop,H
+e054835fe6c3a1f035ce,XYLØ,"electronic,pop",M
+e10ea179c034be31c374,Bernard Herrmann,soundtrack,H
+ead1d5b03e5814587ae2,DDG,hiphop,H
+963bd147e3a926952179,Frank Walker,electronic,H
+8cfba4c805b2762943ac,Haley Heynderickx,folk,H
+e10733cb504f714a97ee,Mick Harvey,rock,H
+b1e577b7882991430664,the bird and the bee,"electronic,pop",H
+97b895cb9ae241849846,Kevin Sherwood,soundtrack,H
+d5cfff978becba03c5a3,Kiki Rockwell,folk,M
+a6d15fa1f9a2aa9767e6,Kris Allen,"pop,rock",H
+69657e4311c13d06de4a,Brad Breeck,soundtrack,H
+29216fdb1eaf56a28139,Dave Porter,soundtrack,H
+f6124362b14b29c1ce2f,Josh Homme,rock,H
+faeb97f3f67898dfbdde,Natalie Jane,pop,H
+a19fcd38c9b03727dc06,XO TEAM,electronic,M
+5ef694fce2928f0d0985,Andy Shauf,"folk,rock",H
+3429e5140209ae0328b8,Justin Hurwitz,"soundtrack,jazz",H
+fb17e5b2757b6f0c6384,Keira Knightley,"soundtrack,pop",H
+5a2d0d64595c69b81e94,Larry June,hiphop,H
+bd948b4c7cea8ca7d278,Mirah,"rock,folk",M
+05eae41eff7e2b7cd227,ELI,electronic,M
+94dda3229bee1746e476,Jess Glynne,pop,H
+12e4febe08f8e937a65e,Sabrina Claudio,rnb,H
+43f62fa29e3e85aa194f,Daughter,"rock,folk",H
+7c9b24237435d6100335,Hey Violet,"pop,rock",H
+aa4a7b779f49e99d4ea4,James Blake,"electronic,rnb",H
+b90b3a9257d3db9889d6,Ryan Gosling,soundtrack,H
+2d0cd2dc1737e8581272,Sofia Carson,pop,H
+5702f73e443f4482adbd,DeathbyRomy,"electronic,pop",M
+4d2e842a93ce47f0159a,Michael Kamen,soundtrack,H
+15caa92140789d83ebaa,Normani,"rnb,pop",H
+4a10ccdabe92428bc31c,Broken Bells,"rock,electronic",H
+912cca565c5aa6c5dadc,Cathedrals,rock,M
+fb1806f124eb7a91ce05,Lisa O'Neill,folk,H
+55538875dc2da126e415,Fleurie,"electronic,pop",H
+df2341ce541bc95666cf,Jeff Beal,soundtrack,H
+8e15c5fd37e3640be894,Simon Franglen,soundtrack,H
+285b8ddfdc5dc1e4bb48,aeseaes,electronic,M
+c6e41e3e9ff724e49c8c,Avu-chan,rock,H
+cdc8e10ee30d36eb04dd,Mark Mothersbaugh,soundtrack,H
+e21d049dbc50ecbf184c,David Newman,soundtrack,H
+00cc7d9b5e8b01238856,Houston,rnb,M
+0490cb5b81d2f19c3f51,Mashrou' Leila,"rock,world",H
+f663a68bcd41f501c40c,Old Gods of Asgard,"soundtrack,rock",H
+f58d7243c3a484d50588,Pia Baris,pop,M
+2dbd328d7a3e71bfe585,Whethan,electronic,H
+ae4244d55892de10d882,Baby Bash,hiphop,H
+3d1ff5fe0b3b59cdb084,Egzod,electronic,H
+f1e68b356ff1c552f3f3,Rob Thomas,"rock,pop",H
+036f820bd4d969dac8a8,Twin Shadow,"rock,electronic",H
+cfdc8087ca94d43dfda6,Maggie Lindemann,"pop,rock",H
+2532f3b76d6811db1691,MØ,"electronic,pop",H
+6576276936fa73bbb9ef,Oliver Cronin,pop,M
+effdf82071d1596cea2a,Rasheeda,hiphop,H
+d0b01e70d7039ed051a0,Joe Cocker,"rock,soul",H
+8e0eb19f4b86d0a97b39,Kailee Morgue,pop,M
+f2d9294edd86556a56a5,Magic Wands,rock,M
+11435276df08701aa76f,Carmen Twillie,soundtrack,H
+1eb3d7471e5dc92f36b0,Corbin Bleu,pop,H
+f9163913d74a88be5170,Keke Palmer,"pop,rnb",H
+403bacceb039a9ba8a1e,Koji Kondo,soundtrack,H
+2e1a3495360d89237da7,Los Lobos Featuring Arturo Sandoval,"rock,latin",H
+3f670630c952c6573466,Russell Watson,classical,H
+3829e8caf4df28891bf5,Aresty.,electronic,M
+77cf80f9efccefae02a6,Chad Brock,country,H
+94c497bf871fb22d7e1c,Dreamville,hiphop,H
+c2e264f2c8ae446c56c6,John Debney,soundtrack,H
+fac8d0b4e0044a980195,Sofi Tukker,electronic,H
+58553e0833853d90b70b,Tom Hiddleston,soundtrack,M
+3793871d1bf2cc250c4a,Mark Morrison,"rnb,pop",H
+2603d0de1cd7e3556360,Pretenders,rock,H
+81e925e31757e01b8fb3,Searows,folk,H
+8620c99c25e02f376301,Glasser,electronic,M
+8d583a9b0d5d1e0f25e5,Luis Bacalov,soundtrack,H
+cd8326f96dd74abbd9c0,Other Lives,"rock,folk",H
+46a816da37dd578a8351,Sean Callery,soundtrack,H
+f95c474873a293b6fb78,The Royal Philharmonic Concert Orchestra,classical,H
+a0e019668cfb2385b95b,Ari Pulkkinen,soundtrack,H
+63e90336d7a71d21d7a1,Cyn,pop,M
+59edebe0461c3e55593b,Daniele Luppi,soundtrack,H
+dffb05587cd9cf971f55,Jesse Harlin,soundtrack,H
+1a2450d50e4b0b18f81b,Sam Bruno,pop,M
+60913c52d9b4297da1fa,SHAED,"pop,electronic",H
+90f5cedd0d14753e570d,Christopher Drake,soundtrack,H
+bbdc919e0fc56039cedd,Nathan Johnson,soundtrack,H
+905d2ebe2d3be31f8688,Saint Motel,"rock,pop",H
+2f5ee6220e44125ddd6f,Babeheaven,"electronic,rnb",H
+4395bdcbdaf4ab7dd483,LIL TAY,hiphop,H
+13a6b4f3c74487d8d078,Skott,"electronic,pop",M
+25e27ff3d0cb470239d4,Frederik Wiedmann,soundtrack,H
+ccb21f20e0167485726d,Kevin MacLeod,soundtrack,H
+6dd7b3db661d65fb9f0a,Kindness,"rnb,electronic",H
+efe5b90aa73ea2640b97,Lola Blanc,pop,M
+809132a3fc02496db4b4,Siiickbrain,"electronic,rock",M
+66b5d5a3db5acbb7356a,Donna Missal,"pop,soul",H
+c43bcc84d852bc2db98f,Carnage,electronic,H
+0e5a632163e124cb74c0,Ellise,pop,M
+705eb924ce7371431181,Joan As Police Woman,"rock,soul",H
+fc82cbc629347c890fed,Quevedo,"latin,hiphop",H
+09f21edc1b162c8dd1bc,Mike Shinoda,"hiphop,rock",H
+7679730b1d284e41c7d6,YONAKA,rock,H
+e8a9109112d8fe6acfcb,Alice Boman,"folk,pop",H
+c4f54f4f72c9b4621149,Shuggie Otis,"soul,rnb",H
+cf823c5d3abfe159e427,Laura Karpman,soundtrack,H
+2bb12afaa35e3bf7b75f,Mumiy Troll,rock,H
+0527bf1a4a787a17e848,Nat & Alex Wolff,"pop,rock",H
+ec84a2e13ea85f710892,Evan Rachel Wood,soundtrack,M
+1cbdbeff66ccc2762620,Mykki Blanco,hiphop,H
+6f88d397bfbec0c40981,Santigold,"electronic,hiphop",H
+700a8eac1d78c844c035,Sorana,pop,M
+4ecd8f9ec93f4dff4067,David Kushner,"pop,folk",H
+e45b2b5f7a8613ea0e84,Capital Cities,"electronic,pop",H
+fd2fb60fc7dfd1849e28,Jet,rock,H
+43cc6268c1f1903e15bf,George Michael,pop,H
+48fc7b71875c4b74b113,AJ Mitchell,pop,H
+ca74f9ed37a9e963c6b7,Masego,"rnb,jazz",H
+93ce6854084c8e3768f9,Patrick Watson,"folk,pop",H
+f1f1dd2f3dff86f4155e,mazie,"pop,rock",M
+a083d819f8a3a12c1204,Daya,pop,H
+925261f5ab219dae591f,Good Neighbours,folk,M
+fd39d5dcfd2b9cb8da10,Jay Sean,"rnb,pop",H
+fbb4dbb2d84d354cb9e6,Surfaces,pop,H
+ee8c702e988bd12d1fcd,Jubël,electronic,M
+4e50bc54648eb8cc2fe0,Starship,"rock,pop",H
+9a984647b3fa257d6fdd,Beach Bunny,rock,H
+51a77b677947a8108439,Matt and Kim,"electronic,pop",H
+191321f7e6987628e6e9,Peach Tree Rascals,"rock,pop",H
+1da0005d68e639091cce,YALL,"electronic,pop",M
+38861bb3e14722e1b8c7,3OH!3,"electronic,pop",H
+d0a4329d3eb61154a974,4 Non Blondes,rock,H
+e9ef480aa784f5a6781d,Alanis Morissette,"rock,pop",H
+7804def96314fdb6c197,Ane Brun,folk,H
+39e5d064ad7b74192c41,Angus & Julia Stone,folk,H
+20d2302bf9629e7d442a,Ayesha Erotica,"electronic,pop",H
+c2384e9180a2ee499ac8,Chance Peña,pop,H
+5aa0c2d805616d5ae81b,El Michels Affair,"soul,hiphop",H
+151a9b35f477772c864e,Genevieve Stokes,"pop,folk",H
+e68519fda610e295057a,Joel McNeely,soundtrack,H
+bfadc2e9fef79e290f95,Karin Dreijer Andersson,electronic,H
+4ae3ab67bc58046ad9f6,KSI,hiphop,H
+d32df7a8f2c27a8d632f,London Music Works,soundtrack,H
+facee6dd84c950b54361,LP,"rock,pop",H
+7cece7cd16ec3a8eb006,Michael Abels,soundtrack,H
+4f9292315782842c5744,Neil Diamond,"pop,rock",H
+96b2ec36a9ffd716cc72,No Angels,pop,H
+972b9a186871a3cd9410,Oh No,"hiphop,soundtrack",H
+4ef3234341eced714d11,Palaye Royale,rock,H
+e7f52d0a1c0337d8d4fe,Pink Sweat$,rnb,H
+8bec1669f3108f5338f6,salem ilese,pop,H
+eb9a2c4feea8ccefe12c,Sam Tinnesz,"rock,pop",M
+c9c612e52e4662ca643d,Sarah Jaffe,"folk,rock",M
+ac3ef7c2b830119c018e,Stephen Dawes,pop,M
+54731fd3963e41ce2a20,The Film Score Orchestra,soundtrack,H
+1e000f03210ff8cbbd0e,The Real Thing,"soul,rnb",H
+bb6f4e472f707f23b51c,Thornetta Davis,"soul,rnb",M
+d5050b93183688c8f196,Transviolet,pop,M
+0d074a60cd9b28c74882,Vacations,rock,H
+c2830598e1f26ff016fc,VCTRYS,rock,M
+2dd2a9a8084464c566d9,Vundabar,rock,H
+3aa711ecf6c5bdc7b374,YG,hiphop,H
