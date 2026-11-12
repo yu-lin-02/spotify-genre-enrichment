@@ -1,9 +1,9 @@
 # Prompt for an independent second-LLM check
 
-Use this with ChatGPT or Gemini to cross-check a sample of `member4_review.csv` (for example
-50 random artists with a verdict other than `still_unresolved`). Paste one batch of up to
-25 artists at a time. Step 1 is answered before the proposed genres are shown, so the model
-judges independently.
+For an optional replication, use a model independent of the research and review being
+compared. Sample Member 3 rows with `member3_status=supported` in `member4_review.csv`.
+Record the selection method and send batches of up to 25 artists. Ask for Step 1 before
+showing the proposals. Match results by `artist_key` if names are ambiguous.
 
 ---
 
@@ -28,11 +28,13 @@ unsupported), with a one-line reason. Use a source URL where you checked one. An
 table: artist | verdict | corrected genres | reason | source.
 
 ```
-<artist name> — proposed: <final_genres_json> — source: <member3_source_url>
+<artist name> — proposed: <member3_genres_json> — source: <member3_source_url>
 ...
 ```
 
 ---
 
-Record the model name, date, and both tables. Agreement rate = AGREE / (AGREE + REVISE +
-REJECT) among artists the model identified.
+Record the model name, date, and both tables. Report AGREE / (AGREE + REVISE + REJECT)
+among artists the model identified, with the numerator and denominator. For an audit of
+the final consolidated tags, use the sources attached to the final decision or identify
+the evidence as track and album titles alone.

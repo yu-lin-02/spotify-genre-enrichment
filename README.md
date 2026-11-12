@@ -34,7 +34,7 @@ Of the 2,613 fills, 1,566 came from LLM-assisted web research, 680 from the hist
 
 ## Member 4 – Genre Enrichment – Validation
 
-Member 4 reviewed all Member 3 proposals with a second LLM, filled 160 unresolved groups from their dataset tracks, standardised labels and merged the result into the track-level dataset (93.3% of tracks now have a genre). See [MEMBER4.md](MEMBER4.md). After running `enrich.py`, run `python member4/consolidate.py` and `python member4/prepare_member5.py`. The handoff to Member 5 (Hierarchical Clustering – JASP) is in [HANDOFF_MEMBER5.md](HANDOFF_MEMBER5.md).
+Member 4 compared Member 3 proposals with a second LLM, reviewed differences, and filled 160 unresolved groups using their dataset track and album titles. The consolidated dataset, including the source follow-up, has a genre on 8,010 of 8,582 tracks (93.3%). After running `enrich.py`, run `python member4/consolidate.py` and `python member4/prepare_member5.py`. [Validation results](MEMBER4.md) · [Member 3 and 4 audit](research/member3_member4_audit.md) · [Clustering handoff](HANDOFF_MEMBER5.md)
 
 ## Evidence and identity matching
 

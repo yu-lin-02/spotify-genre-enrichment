@@ -9,9 +9,9 @@ Writes to outputs/:
   member5_jasp_genre_features.csv one row per genre with numeric features for JASP hierarchical
                                   clustering (genres used by at least --min-artists artists)
 
-An "artist" is one artist name with one final genre list. Three names (Central Cee, Emilio,
-Ghostemane) carry two different genre lists across snapshots or namesakes and are kept
-as separate artists.
+An artist profile is one display name with one final genre list. The counts labeled
+"artists" in the generated files count profiles. Different lists can reflect a namesake
+or different tags for the same artist.
 """
 
 import argparse

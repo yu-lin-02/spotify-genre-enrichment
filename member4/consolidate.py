@@ -14,8 +14,9 @@ Rules
 - Rows with an original genre keep it, standardised (spelling and list format only).
 - Rows Member 3 filled take Member 4's final genres for that artist (accepted, revised,
   or blank when rejected).
-- Rows of unresolved artists take Member 4's track-corroborated fill when one exists.
-- Rows Member 3 marked identity-unconfirmed, and rows without an artist name, stay blank.
+- Rows of unresolved artists take Member 4's fill when both the track and album are corroborated.
+- Identity-unconfirmed rows stay blank unless a follow-up verifies their exact track ID.
+- Rows without an artist name stay blank.
 
 Also writes an artist-level table and a tag frequency table for the clustering teams.
 """
@@ -26,6 +27,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from decisions import REVIEWED_TRACK_IDS
 from standardise import parse_original, to_json
 
 ADDED = ["artist_genres_final", "genre_final_source", "genre_validation", "genre_note"]
@@ -37,29 +39,60 @@ def load(path):
         return reader.fieldnames, list(reader)
 
 
-def consolidate(enriched_path, review_path, output_path, summary_path):
+def load_fill_scope(path, review):
+    _, rows = load(path)
+    scopes = {}
+    for row in rows:
+        key = row["artist_key"]
+        entry = review.get(key)
+        if (key in scopes or entry is None or entry["verdict"] != "member4_fill"
+                or entry["artist_name"] != row["artist_name"]):
+            raise ValueError(f"Unexpected corroboration entry for {key}")
+        titles = set(row["example_tracks"].split("; ")) - {""}
+        albums = set(row["albums"].split("; ")) - {""}
+        if not titles or not albums:
+            raise ValueError(f"Missing track or album corroboration for {key}")
+        scopes[key] = (titles, albums)
+    if {key for key, entry in review.items() if entry["verdict"] == "member4_fill"} != scopes.keys():
+        raise ValueError("Every Member 4 fill needs track and album corroboration")
+    return scopes
+
+
+def consolidate(enriched_path, review_path, output_path, summary_path, corroboration_path):
     fields, rows = load(enriched_path)
     if set(ADDED) & set(fields):
         raise ValueError("Input already contains Member 4 columns; use Member 3's enriched output.")
     _, review_rows = load(review_path)
     review = {r["artist_key"]: r for r in review_rows}
+    if len(review) != len(review_rows):
+        raise ValueError("Duplicate artist keys in the Member 4 review")
+    fill_scope = load_fill_scope(corroboration_path, review)
 
     out = []
     for row in rows:
         status = row["genre_status"]
         key = row["artist_research_key"]
         rev = review.get(key)
+        reviewed_name = REVIEWED_TRACK_IDS.get(row["track_id"])
+        if reviewed_name and (status != "member3_identity_unconfirmed" or rev is None
+                              or rev["artist_name"] != reviewed_name or rev["verdict"] != "revise"):
+            raise ValueError(f"Follow-up review does not match track {row['track_id']}")
         final, source, verdict, note = [], "", "", ""
         if status == "original":
             final, source, verdict = parse_original(row["artist_genres"]), "original", "original"
-        elif status == "member3_supported":
+        elif status == "member3_supported" or reviewed_name:
             if rev is None:
                 raise ValueError(f"No Member 4 review for artist key {key}")
             final = json.loads(rev["final_genres_json"] or "[]")
             source, verdict, note = rev["final_source"], rev["verdict"], rev["review_note"]
-        elif status == "member3_unresolved" and rev and rev["verdict"] == "member4_fill":
-            final = json.loads(rev["final_genres_json"])
-            source, verdict, note = rev["final_source"], rev["verdict"], rev["review_note"]
+        elif status == "member3_unresolved" and key in fill_scope:
+            titles, albums = fill_scope[key]
+            if row["track_name"] in titles and row["album_name"] in albums:
+                final = json.loads(rev["final_genres_json"])
+                source, verdict, note = rev["final_source"], rev["verdict"], rev["review_note"]
+            else:
+                verdict = "identity_unconfirmed"
+                note = "Member 4 corroboration did not cover this track and album."
         elif status == "member3_identity_unconfirmed":
             verdict = "identity_unconfirmed"
             note = "Same artist name as a researched group, but no shared album or artist metrics."
@@ -96,7 +129,7 @@ def consolidate(enriched_path, review_path, output_path, summary_path):
 
 
 def write_artist_tables(rows, out_dir):
-    """One row per artist name and source, plus tag counts, for Members 5 and 6."""
+    """Write one profile per name and genre list, plus tag counts, for Members 5 and 6."""
     artists = {}
     for r in rows:
         name = r["artist_name"].strip()
@@ -124,10 +157,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--enriched", type=Path, default=root / "outputs" / "spotify_enriched.csv")
     parser.add_argument("--review", type=Path, default=root / "member4" / "member4_review.csv")
+    parser.add_argument("--corroboration", type=Path, default=root / "member4" / "fill_corroboration.csv")
     parser.add_argument("--output", type=Path, default=root / "outputs" / "spotify_genres_final.csv")
     parser.add_argument("--summary", type=Path, default=root / "outputs" / "member4_summary.json")
     args = parser.parse_args()
-    consolidate(args.enriched, args.review, args.output, args.summary)
+    consolidate(args.enriched, args.review, args.output, args.summary, args.corroboration)
 
 
 if __name__ == "__main__":

@@ -33,7 +33,6 @@ SYNONYMS = {
     "lofi": "lo-fi",
     "lo fi": "lo-fi",
     "soundtracks": "soundtrack",
-    "film score": "soundtrack",
     "video game": "video game music",
     "videogame music": "video game music",
 }

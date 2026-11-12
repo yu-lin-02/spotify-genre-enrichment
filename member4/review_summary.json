@@ -1,14 +1,28 @@
 {
   "reviewer_model": "Claude Opus 5.5 (Anthropic)",
+  "member3_llm_web_model": "OpenAI Codex (GPT-6-based, exact model ID not recorded)",
+  "blind_family_comparison": {
+    "all_supported": {
+      "proposals": 794,
+      "with_blind_assessment": 745,
+      "with_family_overlap": 698,
+      "overlap_rate_among_assessed": 0.9369
+    },
+    "llm_web": {
+      "proposals": 168,
+      "with_blind_assessment": 140,
+      "with_family_overlap": 135,
+      "overlap_rate_among_assessed": 0.9643
+    }
+  },
   "artist_groups": 1336,
   "by_verdict": {
-    "agree": 689,
+    "agree": 688,
     "still_unresolved": 382,
     "member4_fill": 160,
     "source_only": 49,
     "accept_after_review": 38,
-    "revise": 15,
-    "reject_needs_review": 3
+    "revise": 19
   },
   "by_member3_method_and_verdict": {
     "llm_web|accept_after_review": 3,
@@ -17,10 +31,9 @@
     "llm_web|source_only": 28,
     "llm_web|still_unresolved": 1,
     "musicbrainz_catalog|accept_after_review": 14,
-    "musicbrainz_catalog|agree": 215,
+    "musicbrainz_catalog|agree": 214,
     "musicbrainz_catalog|member4_fill": 160,
-    "musicbrainz_catalog|reject_needs_review": 3,
-    "musicbrainz_catalog|revise": 8,
+    "musicbrainz_catalog|revise": 12,
     "musicbrainz_catalog|source_only": 14,
     "musicbrainz_catalog|still_unresolved": 381,
     "spotify_catalog|accept_after_review": 21,
@@ -28,6 +41,6 @@
     "spotify_catalog|revise": 5,
     "spotify_catalog|source_only": 7
   },
-  "groups_with_final_genres": 951,
-  "distinct_final_tags": 426
+  "groups_with_final_genres": 954,
+  "distinct_final_tags": 429
 }

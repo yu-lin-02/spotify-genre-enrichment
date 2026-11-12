@@ -22,6 +22,7 @@ from genre_families import family_set, normalise_family_list
 from standardise import clean_list, to_json
 
 REVIEWER_MODEL = "Claude Opus 5.5 (Anthropic)"
+MEMBER3_LLM_WEB_MODEL = "OpenAI Codex (GPT-6-based, exact model ID not recorded)"
 FIELDS = [
     "artist_key", "artist_name", "member3_status", "member3_method", "member3_genres_json",
     "member3_source_url", "reviewer_model", "blind_families", "blind_confidence",
@@ -115,8 +116,22 @@ def main():
         writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+    supported = [r for r in rows if r["member3_status"] == "supported"]
+    blind_comparison = {}
+    for name, proposals in (("all_supported", supported),
+                            ("llm_web", [r for r in supported if r["member3_method"] == "llm_web"])):
+        identified = sum(bool(r["blind_families"]) for r in proposals)
+        overlap = sum(bool(r["family_overlap"]) for r in proposals)
+        blind_comparison[name] = {
+            "proposals": len(proposals),
+            "with_blind_assessment": identified,
+            "with_family_overlap": overlap,
+            "overlap_rate_among_assessed": round(overlap / identified, 4) if identified else None,
+        }
     summary = {
         "reviewer_model": REVIEWER_MODEL,
+        "member3_llm_web_model": MEMBER3_LLM_WEB_MODEL,
+        "blind_family_comparison": blind_comparison,
         "artist_groups": len(rows),
         "by_verdict": dict(Counter(r["verdict"] for r in rows).most_common()),
         "by_member3_method_and_verdict": {
