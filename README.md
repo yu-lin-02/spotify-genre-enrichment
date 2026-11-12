@@ -32,6 +32,10 @@ The script uses `spotify_data clean.csv` from [Kaggle version 1](https://www.kag
 
 Of the 2,613 fills, 1,566 came from LLM-assisted web research, 680 from the historical Spotify catalog, and 367 from MusicBrainz. The unresolved rows include 146 tracks with insufficient identity evidence within a named group and three tracks with no artist name. The source catalogs' coverage and genre vocabularies affect which names receive proposals.
 
+## Member 4 – Genre Enrichment – Validation
+
+Member 4 reviewed all Member 3 proposals with a second LLM, filled 160 unresolved groups from their dataset tracks, standardised labels and merged the result into the track-level dataset (93.3% of tracks now have a genre). See [MEMBER4.md](MEMBER4.md). After running `enrich.py`, run `python member4/consolidate.py` and `python member4/prepare_member5.py`. The handoff to Member 5 (Hierarchical Clustering – JASP) is in [HANDOFF_MEMBER5.md](HANDOFF_MEMBER5.md).
+
 ## Evidence and identity matching
 
 The source CSV has track IDs and artist names. A trimmed, Unicode-normalized exact artist name defines a research group, so multiple popularity snapshots can be reviewed together. A group can contain namesakes. A proposed genre is applied to the matching track ID or corroborated track title and to rows with the same name and an album ID or pair of artist metrics in common with those tracks. Rows with unconfirmed identity or missing evidence keep an empty proposed value. The metrics provide a matching clue within this snapshot and can change over time.
