@@ -1,6 +1,6 @@
 # Member 4 – Genre Enrichment – Validation
 
-**Project:** Spotify Global Music Dataset (2009–2025) · **Next:** [Member 5 – Hierarchical Clustering – JASP](HANDOFF_MEMBER5.md)
+**Project:** Spotify Global Music Dataset (2009–2025) · **Next:** [Clustering handoff for Members 5 and 6](docs/handoffs/genre-clustering.md)
 
 Member 4 compared the Member 3 proposals with a blind LLM assessment where available,
 adjudicated differences, and filled additional groups using the dataset's track and album

@@ -1,8 +1,17 @@
 # Spotify artist genre enrichment
 
-Member 3 researches missing artist genres for the Spotify Global Music Dataset project. This repository contains the [implementation plan](PLAN.md), reproducible Python scripts, and [research evidence](research/member3_evidence.csv). The [Member 4 handoff](HANDOFF.md) explains what to review and where to find unresolved cases. The project brief describes how genre enrichment feeds the later clustering work. [Project brief](https://docs.google.com/document/d/1B8ImTz36BaclM0tgBPI0jxTPhBV-Y0bk_A85sVk0Xc8)
+This repository holds the research, review, and clustering inputs for the Spotify Global Music Dataset project. The consolidated dataset has reviewed genre labels for 8,010 of 8,582 tracks. [Project brief](https://docs.google.com/document/d/1B8ImTz36BaclM0tgBPI0jxTPhBV-Y0bk_A85sVk0Xc8)
 
-## Run Member 3’s work
+## Project documentation
+
+| Document | Use |
+| --- | --- |
+| [Implementation plan](docs/implementation-plan.md) | Responsibilities, inputs, and deliverables for Members 3–6 |
+| [Genre validation handoff](docs/handoffs/genre-validation.md) | Member 3 evidence and instructions for the independent review |
+| [Validation results](MEMBER4.md) and [source audit](research/member3_member4_audit.md) | Coverage, model comparison, and source decisions |
+| [Genre clustering handoff](docs/handoffs/genre-clustering.md) | Files and regeneration steps for Members 5 and 6 |
+
+## Setup
 
 Use Python 3.11 or later. Run the same commands from the project folder or from a GitHub Codespace. GitHub stores the code and evidence. KaggleHub downloads the CSV to the Python environment’s cache.
 
@@ -10,6 +19,11 @@ Use Python 3.11 or later. Run the same commands from the project folder or from 
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+```
+
+## Run Member 3’s work
+
+```sh
 python enrich.py --evidence research/member3_evidence.csv
 ```
 
@@ -34,7 +48,7 @@ Of the 2,613 fills, 1,566 came from LLM-assisted web research, 680 from the hist
 
 ## Member 4 – Genre Enrichment – Validation
 
-Member 4 compared Member 3 proposals with a second LLM, reviewed differences, and filled 160 unresolved groups using their dataset track and album titles. The consolidated dataset, including the source follow-up, has a genre on 8,010 of 8,582 tracks (93.3%). After running `enrich.py`, run `python member4/consolidate.py` and `python member4/prepare_member5.py`. [Validation results](MEMBER4.md) · [Member 3 and 4 audit](research/member3_member4_audit.md) · [Clustering handoff](HANDOFF_MEMBER5.md)
+Member 4 compared Member 3 proposals with a second LLM, reviewed differences, and filled 160 unresolved groups using their dataset track and album titles. The clustering handoff lists the JASP and Neo4j files and the commands that generate them. [Validation results](MEMBER4.md) · [Clustering handoff](docs/handoffs/genre-clustering.md)
 
 ## Evidence and identity matching
 
