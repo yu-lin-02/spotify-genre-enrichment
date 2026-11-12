@@ -1,6 +1,6 @@
 # Spotify artist genre enrichment
 
-Member 3 researches missing artist genres for the Spotify Global Music Dataset project. This repository contains the [implementation plan](PLAN.md), reproducible Python scripts, and [research evidence](research/member3_evidence.csv). The [project brief](https://docs.google.com/document/d/1B8ImTz36BaclM0tgBPI0jxTPhBV-Y0bk_A85sVk0Xc8) describes how genre enrichment feeds the later clustering work. Member 4 can use the evidence to run an independent review.
+Member 3 researches missing artist genres for the Spotify Global Music Dataset project. This repository contains the [implementation plan](PLAN.md), reproducible Python scripts, and [research evidence](research/member3_evidence.csv). The [Member 4 handoff](HANDOFF.md) explains what to review and where to find unresolved cases. The project brief describes how genre enrichment feeds the later clustering work. [Project brief](https://docs.google.com/document/d/1B8ImTz36BaclM0tgBPI0jxTPhBV-Y0bk_A85sVk0Xc8)
 
 ## Run Member 3’s work
 
