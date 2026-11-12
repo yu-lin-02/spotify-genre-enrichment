@@ -1,0 +1,28 @@
+{
+  "dataset_handle": "wardabilal/spotify-global-music-dataset-20092025",
+  "dataset_version": 1,
+  "input_filename": "spotify_data clean.csv",
+  "input_sha256": "68fa991751d2004486dc18a6df16dd665b6cb4461315594ea102fd12c660934a",
+  "track_rows": 8582,
+  "missing_genre_rows_before": 3361,
+  "artist_groups_with_missing_genre": 1336,
+  "artist_groups_with_reused_genre": 0,
+  "member3_artist_groups": 1336,
+  "member3_supported_artist_groups": 794,
+  "member3_unresolved_artist_groups": 542,
+  "member3_pending_artist_groups": 0,
+  "artist_groups_fully_filled": 692,
+  "missing_genre_rows_after": 748,
+  "filled_rows_by_method": {
+    "llm_web": 1566,
+    "musicbrainz_catalog": 367,
+    "spotify_catalog": 680
+  },
+  "rows_by_status": {
+    "member3_identity_unconfirmed": 146,
+    "member3_supported": 2613,
+    "member3_unresolved": 599,
+    "no_artist_identity": 3,
+    "original": 5221
+  }
+}

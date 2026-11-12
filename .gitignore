@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+/.env
+/.env.*
+/Spotify Global Music Dataset.pdf
+/data/
+/outputs/
