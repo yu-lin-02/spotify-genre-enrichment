@@ -7,7 +7,7 @@ The consolidated dataset has a genre on **8,010 of 8,582 tracks (93.3%)**. Both 
 | Who | File in `outputs/` | What to use |
 | --- | --- | --- |
 | Member 5 · JASP | `member5_jasp_genre_features.csv` | 224 genre rows. Use `genre` as the row label and the 20 `cooc_*` columns as clustering inputs. |
-| Member 6 · Neo4j | `artist_genres_final.csv` | 2,168 artist profiles and 713 distinct genre labels. Use the `genres_json` list in each row to build genre co-occurrence. |
+| Member 6 · Neo4j | `artist_genres_final.csv` -> `neo4j_artist_genres.csv` | 2,168 artist profiles and 713 distinct genre labels. Run `python member6/prepare_neo4j_import.py` to make a flat profile-genre CSV for Neo4j. |
 | Both · Track-level checks | `spotify_genres_final.csv` | All 8,582 tracks. Use `artist_genres_final` for the reviewed labels, with `genre_final_source`, `genre_validation`, and `genre_note` for provenance. |
 
 The `genre_tag_counts.csv` file gives profile counts for all 713 genres. The `member5_artist_genre_long.csv` file lists 5,103 profile–genre pairs for lookup. The graph input preserves each complete profile and its label list in one row.
@@ -40,7 +40,7 @@ The default table includes genres found in at least five profiles. The other 489
 
 ## Member 6 · Graph clustering in Neo4j
 
-Start with `artist_genres_final.csv`. Treat each input row as one profile, defined by its artist name and complete genre list. Create a node for each genre and connect two genres when they occur in the same profile. Use the number of profiles they share as the edge weight. Keep profile rows distinct even when display names match. Share the graph, community assignments, and the settings used. Compare the results with JASP on the genres that both analyses cover. [Profile and identity notes](../../research/member3_member4_audit.md#clustering-inputs)
+Treat each row in `artist_genres_final.csv` as one profile, defined by its artist name and complete genre list. Run `python member6/prepare_neo4j_import.py` to produce the flat CSV used for import. Create a node for each genre and connect two genres when they occur in the same profile. Use the number of profiles they share as the edge weight. Keep profile rows distinct even when display names match. Share the graph, community assignments, settings, and a useful graph visualization. Compare the results with JASP on the genres that both analyses cover. See the [Neo4j reproducibility guide and initial results](../neo4j-clustering-results.md) and [profile and identity notes](../../research/member3_member4_audit.md#clustering-inputs).
 
 ## Coverage and provenance
 
